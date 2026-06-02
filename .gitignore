@@ -1,0 +1,49 @@
+# Portfolio — internal docs not for public view
+proposal.md
+
+# Environment & secrets
+.env
+*.env.*
+kaggle.json
+
+# GCP credentials
+application_default_credentials.json
+service_account*.json
+gcp_credentials*.json
+
+# Data files
+data/raw/                              # raw Kaggle CSV — download from Kaggle, do not commit
+data/processed/campaigns_encoded.csv  # intermediate file, not needed at runtime
+
+# Model artifacts — pkl files ARE committed (small, needed by the dashboard at runtime)
+models/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
